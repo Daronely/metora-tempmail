@@ -1,25 +1,10 @@
-<div align="center">
+<h1 align="center">متِمپ · Metora TempMail</h1>
 
-<img src="assets/landing.png" alt="متِمپ — Metora TempMail" width="880">
+<p align="center">صندوق ایمیل موقت روی دامنهٔ خودت، با امکان دریافت و ارسال پیوست و زمان‌بندی پیام‌ها.</p>
 
-# ⚡ متِمپ — Metora TempMail
+<p align="center"><a href="README.md">English</a> &nbsp; · &nbsp; <a href="README.fa.md">فارسی</a> &nbsp; · &nbsp; <a href="README.ru.md">Русский</a> &nbsp; · &nbsp; <a href="#setup">راه‌اندازی</a></p>
 
-**ایمیل موقتی که واقعاً کار می‌کنه** — بفرست، بگیر، پیوست کن، زمان‌بندی کن. بدون اسپم، بدون دردسر.
-
-[![Live](https://img.shields.io/badge/%F0%9F%94%B4_LIVE-temp.metora.ir-3CF2D3?style=for-the-badge)](https://temp.metora.ir)
-![PHP](https://img.shields.io/badge/PHP-8.1+-8892BF?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-3CF2D3?style=for-the-badge)
-
-🌐 **[English](README.md)** · **[Русский](README.ru.md)** · **فارسی**
-
-*سرویس کامل ایمیل موقت روی هاست اشتراکی cPanel معمولی — بدون سرور اختصاصی، بدون سرویس ابری، بدون فریم‌ورک.*
-
-**[🚀 دمو زنده](https://temp.metora.ir)** · **[✨ امکانات](#-امکانات)** · **[🎨 افکت‌های-UI](#️-تجربه-و-رابط-کاربری)** · **[📦 نصب](#️-نصب-روی-cpanel-۵-دقیقه)**
-
-</div>
-
----
+<p align="center"><a href="assets/generator.png"><img src="assets/generator.png" width="100%" alt="صندوق ایمیل موقت روی دامنهٔ خودت، با امکان دریافت و ارسال پیوست و زمان‌بندی پیام‌ها." /></a></p>
 
 ## 🎯 چرا متِمپ؟
 
@@ -151,6 +136,8 @@ Cron:  * * * * *  imap_poll + process_scheduled (زمان‌بندی‌ها)
 | `/api/admin.php` | ۲۰+ اکشن مدیریتی |
 
 ---
+
+<a name="setup"></a>
 
 ## 🔧 نصب روی cPanel (۱۵ دقیقه — با تصویر)
 

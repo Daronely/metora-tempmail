@@ -1,25 +1,10 @@
-<div align="center">
+<h1 align="center">Metora TempMail</h1>
 
-<img src="assets/landing.png" alt="Metora TempMail" width="880">
+<p align="center">Временная почта на своём домене с вложениями, отложенной отправкой и тремя языками интерфейса.</p>
 
-# ⚡ Metora TempMail
+<p align="center"><a href="README.md">English</a> &nbsp; · &nbsp; <a href="README.fa.md">فارسی</a> &nbsp; · &nbsp; <a href="README.ru.md">Русский</a> &nbsp; · &nbsp; <a href="#setup">Установка</a></p>
 
-**Одноразовая почта, которая действительно работает** — отправка, получение, вложения, отложенная отправка. Без спама, без хлопот.
-
-[![Live](https://img.shields.io/badge/%F0%9F%94%B4_LIVE-temp.metora.ir-3CF2D3?style=for-the-badge)](https://temp.metora.ir)
-![PHP](https://img.shields.io/badge/PHP-8.1+-8892BF?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-3CF2D3?style=for-the-badge)
-
-🌐 **Русский** · **[English](README.md)** · **[فارسی](README.fa.md)**
-
-*Полноценный сервис одноразовой почты на обычном виртуальном хостинге cPanel — без выделенного сервера, без облаков, без фреймворков.*
-
-**[🚀 Живое демо](https://temp.metora.ir)** · **[✨ Возможности](#-возможности)** · **[🎨 UI-эффекты](#-интерфейс-и-опыт)** · **[📦 Установка](#️-установка-на-cpanel-5-минут)**
-
-</div>
-
----
+<p align="center"><a href="assets/app.png"><img src="assets/app.png" width="100%" alt="Временная почта на своём домене с вложениями, отложенной отправкой и тремя языками интерфейса." /></a></p>
 
 ## 🎯 Почему Metora?
 
@@ -151,6 +136,8 @@ Cron:  * * * * *   imap_poll + process_scheduled
 | `/api/admin.php` | 20+ действий управления |
 
 ---
+
+<a name="setup"></a>
 
 ## 🛠️ Установка на cPanel (15 минут — со скриншотами)
 

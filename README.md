@@ -1,67 +1,44 @@
-<div align="center">
+<h1 align="center">Metora TempMail</h1>
 
-<img src="assets/landing.png" alt="Metora TempMail" width="880">
+<p align="center">A self-hosted temporary mailbox for sending, receiving and scheduling email.<br />English, فارسی and Русский · PHP and MySQL · cPanel deployment</p>
 
-# ⚡ Metora TempMail
+<p align="center"><a href="https://temp.metora.ir/">Open Metora</a> &nbsp; · &nbsp; <a href="#installation">Install</a> &nbsp; · &nbsp; <a href="#architecture">Architecture</a> &nbsp; · &nbsp; <a href="README.fa.md">فارسی</a> &nbsp; · &nbsp; <a href="README.ru.md">Русский</a></p>
 
-**A disposable email service that actually works — real sending, real receiving, real attachments.**
+<p align="center"><a href="assets/generator.png"><img src="assets/generator.png" width="100%" alt="The Persian address generator showing the local part and mail domain" /></a></p>
 
-Self-hosted on any cPanel shared host in ~20 minutes. No Node.js, no Docker, no database server to babysit — just PHP + MySQL + a catch-all mailbox.
+<p align="center"><sub>Choose an address on your domain. The inbox and its attachments follow the retention policy set by the host.</sub></p>
 
-[![Live Demo](https://img.shields.io/badge/Live-temp.metora.ir-3CF2D3?style=flat-square)](https://temp.metora.ir/)
-[![License](https://img.shields.io/badge/License-MIT-3CF2D3?style=flat-square)](LICENSE)
-[![PHP](https://img.shields.io/badge/PHP-7.4%2B-777BB4?style=flat-square&logo=php)]()
-[![Languages](https://img.shields.io/badge/UI-English%20%7C%20%D9%81%D8%A7%D8%B1%D8%B3%DB%8C%20%7C%20%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-3CF2D3?style=flat-square)]()
+## What a mailbox can do
 
-**[English](README.md)** · **[فارسی](README.fa.md)** · **[Русский](README.ru.md)**
+| In the inbox | On the server |
+| --- | --- |
+| Receive a message and open its attachments | The IMAP poller reads the catch-all mailbox and routes messages by recipient. |
+| Compose a reply or schedule it for later | The send endpoint handles outgoing mail. A cron job processes the scheduled queue. |
+| Switch languages and themes | The interface supports right-to-left Persian and light or dark themes. |
 
-</div>
-
----
-
-## 🤔 Why Metora?
-
-Most temp-mail services are **read-only toys**: you can receive mail, but try *replying* to a verification email or *sending* an attachment and you hit a wall. Metora is a full mail client wrapped around a disposable identity:
-
-| Capability | Typical temp-mail | Metora |
-|---|:-:|:-:|
-| Receive email (incl. from Gmail, Outlook…) | ✅ | ✅ |
-| **Send** email to any address | ❌ | ✅ |
-| Attachments (send **and** receive, up to 2 MB) | ❌ | ✅ |
-| **Automatic OTP / verification-code extraction** | ❌ | ✅ |
-| Scheduled sending (“send this in 2 hours”) | ❌ | ✅ |
-| QR hand-off — beam your inbox to your phone & **log in by scanning** | ❌ | ✅ |
-| Trilingual UI with full RTL | ❌ | ✅ |
-| Self-host on cheap shared hosting | ❌ | ✅ |
-
-Everything is wiped automatically every 6 hours — the whole inbox, attachments and all — so the service stays clean and your users stay anonymous.
-
----
-
-## 📸 What it looks like
-
-| Landing (dark neon) | Inbox & OTP extraction |
-|---|---|
-| ![](assets/landing.png) | ![](assets/app.png) |
-
-| Scheduled send | QR login (scan → you're in) |
-|---|---|
-| ![](assets/qr-login.png) | ![](assets/admin-requests.png) |
+| Inbox and reading pane | Message composer |
+| :---: | :---: |
+| ![Inbox and reading pane](assets/app.png) | ![Message composer](assets/compose.png) |
 
 <details>
-<summary><b>More screenshots</b></summary>
+<summary><b>Mobile view, themes and administration</b></summary>
 
-| Persian UI (RTL) | Admin panel (trilingual) |
-|---|---|
-| ![](assets/fa.png) | ![](assets/admin-requests.png) |
+| Light theme | Admin overview |
+| :---: | :---: |
+| ![Light theme](assets/light-theme.png) | ![Admin overview](assets/admin.png) |
 
-![](assets/mobile.png)
+<p align="center"><img src="assets/mobile.png" width="310" alt="Mobile layout of Metora TempMail" /></p>
 
 </details>
 
----
+## Before you deploy
 
-## 🚀 Features
+Use a mail domain you control and a dedicated catch-all mailbox. Check the host’s outbound mail policy, cron support and database access first. Confirm your retention settings before inviting users. Temporary addresses are unsuitable for long-term account recovery.
+
+<details>
+<summary><b>Feature reference and admin controls</b></summary>
+
+## Features
 
 - **⚡ 10-second signup** — just a username and a password. No phone, no captcha, no personal data.
 - **📥 Real receiving** — a catch-all mailbox + IMAP poller (runs every minute) delivers mail from *any* external sender (Gmail, Outlook, …) into the right inbox, with **SHA-256 de-duplication** and a 5-minute fuzzy-dedup fallback.
@@ -87,7 +64,11 @@ Everything is wiped automatically every 6 hours — the whole inbox, attachments
 
 ---
 
-## 🧱 Architecture
+</details>
+
+<a name="architecture"></a>
+
+## Architecture
 
 ```
                  ┌────────────────────────────────────────────────┐
@@ -144,7 +125,9 @@ Everything is wiped automatically every 6 hours — the whole inbox, attachments
 
 ---
 
-## 🛠 Installation (cPanel, ~20 minutes)
+<a name="installation"></a>
+
+## Installation on cPanel
 
 > Full visual walkthrough with 15 screenshots lives on the [live site → “Self-host” section](https://temp.metora.ir/#guide).
 
